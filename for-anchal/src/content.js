@@ -16,10 +16,10 @@ export default {
   ],
   // Replace photo paths and text with your real ones.
   memories: [
-    { title: 'Our first conversations', text: 'Write what you remember here.', photo: 'photos/placeholder.svg' },
-    { title: 'Our video calls', text: 'Add a moment from a call.', photo: 'photos/placeholder.svg' },
-    { title: 'The day we met, in Indore', text: 'What did you notice first?', photo: 'photos/placeholder.svg' },
-    { title: 'Little things', text: 'Something small worth keeping.', photo: 'photos/placeholder.svg' },
+    { title: 'Our first conversations', text: 'Write what you remember here.', photo: 'photos/1.jpeg' },
+    { title: 'Our video calls', text: 'Add a moment from a call.', photo: 'photos/2.jpeg' },
+    { title: 'The day we met, in Indore', text: 'What did you notice first?', photo: 'photos/3.jpeg' },
+    { title: 'Little things', text: 'Something small worth keeping.', photo: 'photos/4.jpeg' },
   ],
   letter: [
     'I don’t know exactly when you became someone I started looking forward to every day.',
